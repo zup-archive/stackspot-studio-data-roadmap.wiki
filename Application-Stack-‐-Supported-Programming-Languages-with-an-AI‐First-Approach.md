@@ -65,3 +65,8 @@ This section overviews the global variables used within the Java stacks and thei
 | project_build_tool  | The build tool used for automation          | "maven"            |
 | project_source_encoding | The character encoding for the project   | "UTF-8"            |
 | project_language_version | The Java version for the project      | "17"               |
+
+
+Available Stacks:
+
+* [Java](https://github.com/stack-spot/supporting-content-app-java)
