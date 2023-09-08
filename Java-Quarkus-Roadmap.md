@@ -24,9 +24,6 @@ We are committed to continually enhancing your Quarkus development experience. H
 - BaseErrorHandler
 - APIErrorHandler
 
-### Core
-- Microprofile Implementation
-- Dependency Injection Enhancements
 
 ### Persistence
 - Hibernate ORM Integration
@@ -65,4 +62,4 @@ We are committed to continually enhancing your Quarkus development experience. H
 - Role-Based Access Control
 - Security Best Practices
 
-I'd like you to please stay tuned for these upcoming releases that will take your Quarkus development to the next level. Whether you're new to Quarkus or an experienced developer, this roadmap and our forthcoming releases will guide you in mastering Quarkus and building highly efficient and scalable Java applications.
+Please stay tuned for these upcoming releases that will take your Quarkus development to the next level. Whether you're new to Quarkus or an experienced developer, this roadmap and our forthcoming releases will guide you in mastering Quarkus and building highly efficient and scalable Java applications.
