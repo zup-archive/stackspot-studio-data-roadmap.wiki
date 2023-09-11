@@ -34,6 +34,10 @@ As a team, we believe in effective communication and collaboration. To ensure th
 Feel free to contact any team member if you have questions suggestions, or would like to contribute to our mission. We look forward to an exciting journey ahead!
 
 
+**Monthly Tech Meeting**
+
+- **TBD**
+
 ## Project Board
 
 We use a project board on GitHub to track and manage our issues and tasks. You can find our project board here:
