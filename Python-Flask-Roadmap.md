@@ -12,10 +12,12 @@ In this Flask roadmap, we have organized our content to guide you through your j
 
 - **Installation and Setup:** Get Flask installed and set up your development environment.
 - **Creating Your First Flask App:** Build a basic Flask application to understand the fundamentals.
+- **Creating Your First Fast API:** Build a basic Fast API application to understand the fundamentals.
 
 ### Web Development with Flask
 
 - **Routing:** Define routes and handle requests in Flask.
+- **Routing:** Define routes and handle requests in Fast API.
 - **Templates:** Explore Flask's templating engine for dynamic web content.
 - **Forms:** Create forms to collect and validate user input.
 - **Authentication and Sessions:** Secure your application with user authentication and session management.
@@ -24,7 +26,8 @@ In this Flask roadmap, we have organized our content to guide you through your j
 ### Data Persistence
 
 - **Working with Databases:** Integrate databases like SQLite, MySQL, or PostgreSQL with Flask using SQLAlchemy or other libraries.
-- **Object-Relational Mapping (ORM):** Learn how to use Flask-SQLAlchemy for ORM.
+- **Object-Relational Mapping (ORM):** Learn to use Flask-SQLAlchemy for ORM.
+- **Object-Relational Mapping (ORM):** Learn to use ORM with Fast API.
 
 ### Testing and Deployment
 
@@ -41,4 +44,5 @@ In this Flask roadmap, we have organized our content to guide you through your j
 ### Documentation and Best Practices
 
 - **API Documentation:** Generate documentation for your Flask APIs.
+- **API Documentation:** Generate documentation for your Fast API.
 - **Best Practices:** Learn Flask best practices for structuring and coding applications.
