@@ -15,7 +15,7 @@ In this Flask roadmap, we have organized our content to guide you through your j
 
 ### Web Development with Flask
 
-- **Routing:** Learn how to define routes and handle requests in Flask.
+- **Routing:** Define routes and handle requests in Flask.
 - **Templates:** Explore Flask's templating engine for dynamic web content.
 - **Forms:** Create forms to collect and validate user input.
 - **Authentication and Sessions:** Secure your application with user authentication and session management.
