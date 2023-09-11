@@ -43,6 +43,31 @@ A critical aspect of the Alpha User process is avoiding direct contact between t
 
 - **Bug Identification:** If an Alpha User encounters a bug without direct assistance, it indicates a genuine issue that needs fixing rather than a workaround.
 
+
+## The Current Users Tests
+
+To further improve the software quality within the Java Stacks App scope, we actively involve a group of dedicated Alpha Users. These Alpha Users play a pivotal role in testing, reviewing, and providing feedback to enhance the software. Our initial group of Alpha User candidates consists of the following individuals:
+
+1. **Rafael Ponte**
+   - Email: rafael.ponte@zup.com.br
+
+2. **Gilmarques de Castro**
+   - Email: gilmarques.castro@zup.com.br
+
+3. **Alberto Luiz Oliveira Tavares de Souza**
+   - Email: alberto.tavares@zup.com.br
+
+4. **Rafael Rossignol Felipe**
+   - Email: rafael.felipe@zup.com.br
+
+5. **Otávio Landim**
+   - Email: otavio.landim@zup.com.br
+
+These individuals have volunteered to be among our initial Alpha Users, and we greatly appreciate their commitment to helping us enhance the software quality. They will actively participate in the testing, documentation review, and feedback process, ensuring that the software meets the highest standards of excellence.
+
+The insights and feedback gathered from these Alpha Users will be instrumental in refining the software and its documentation, providing a better experience for all users within the Java Stacks App scope.
+
+
 ## Conclusion
 
 Alpha Users are invaluable assets in the App scope of Java Stacks. Their commitment to testing, reviewing, and providing feedback through the lens of Documentation helps ensure that the software is of the highest quality. This collaborative approach benefits developers and end-users by delivering reliable and user-friendly software.
